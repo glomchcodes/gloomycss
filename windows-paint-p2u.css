@@ -1,0 +1,496 @@
+/*
+CREDITS
+  CSS: gloom (#609257)
+
+RULES
+  1. Keep the credit when editing or sharing this stylesheet.
+  2. Do not repost this template or claim it as your own.
+  3. Personal edits are welcome. Ask before redistributing.
+  4. This theme is unofficial and not affiliated with Lioden.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap');
+
+/* COLORS & FONTS */
+:root {
+    --bg: #3a6ea5;
+    --box: #c0c0c0;
+    --box-alt: #d4d0c8;
+    --line: #808080;
+    --text: #000000;
+    --muted: #404040;
+    --heading: #000080;
+    --link: #0000ee;
+    --accent: #000080;
+    --on-accent: #ffffff;
+    --energy: #000080;
+    --hunger: #008080;
+    --exp: #800080;
+    --radius: 0px;
+
+    --body-font: 'Tahoma', 'Noto Sans', sans-serif;
+    --head-font: 'Trebuchet MS', 'Noto Sans', sans-serif;
+}
+
+/* PAGE */
+body {
+    background: var(--bg) url('https://i.ibb.co/tTjCvsSh/44x6ddt96t9e1.jpg') center top / cover fixed;
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+html.nolayout {
+    background: none !important;
+}
+
+.container.main,
+.col-md-9 {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+/* TOPBAR & NAV */
+.topbar,
+.navbar,
+.breadcrumb,
+.navbar-toggle {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.topbar,
+.breadcrumb {
+    background: var(--box-alt) !important;
+}
+
+.navbar-collapse {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar li a:hover {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* css by gloom · #609257 */
+.breadcrumb::after {
+    content: "css by gloom (#609257)";
+    float: right;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* HEADINGS & LINKS */
+h1,
+h2,
+h3 {
+    color: var(--heading) !important;
+    font-family: var(--head-font);
+}
+
+h1 { font-size: 56px; text-align: center !important; }
+h2 { font-size: 24px; }
+h3 { font-size: 18px; }
+
+a:link,
+a:visited {
+    color: var(--link) !important;
+    background: none !important;
+}
+
+a:hover {
+    color: var(--accent) !important;
+}
+
+/* BOXES */
+.panel,
+.alert,
+.feature,
+div.left,
+.cave-grid,
+.mound-grid,
+div#commentBox,
+div.emoteList.active,
+.s-chat-message:nth-child(odd) {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.alert {
+    text-align: center !important;
+}
+
+.xsmall {
+    font-size: 14px !important;
+}
+
+/* LABELS & COMMENTS */
+.comment,
+.table .left,
+.inner-table .left,
+.s-chat-message:nth-child(even) {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.inner-table .right {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border-radius: var(--radius) !important;
+}
+
+.table {
+    background: transparent;
+    border: none !important;
+    border-collapse: separate;
+}
+
+.right_odd {
+    background: none !important;
+}
+
+.breadcrumb,
+.text-muted,
+.s-chat-message_timestamp,
+div#lblCharacterCounter {
+    color: var(--muted) !important;
+}
+
+/* BARS */
+.top,
+.bottom,
+th,
+.featured-lion,
+.alert-danger,
+.alert-warning,
+.badge,
+.s-chat-message__pinned {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.top a,
+.bottom a,
+th a,
+.top a:visited,
+.bottom a:visited,
+th a:visited {
+    color: var(--on-accent) !important;
+    text-decoration: none !important;
+}
+
+.featured-lion {
+    max-width: 640px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+
+/* PROGRESS BARS */
+.progress {
+    background: var(--line);
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar {
+    background: var(--exp) !important;
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar-warning { background: var(--energy) !important; }
+.progress-bar-danger { background: var(--hunger) !important; }
+.progress div { color: var(--on-accent) !important; }
+
+/* INPUTS & BUTTONS */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button,
+button#label_currentChannel,
+button.channelSwitcher,
+.s-chat-sidebar #fraChatChannelMenu {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover,
+button.channelSwitcher.active {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* CHAT */
+div#chatMessageContainer {
+    border: none !important;
+}
+
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+    background-color: var(--box-alt) !important; /* (keep as background-color) */
+    border-left: 4px solid var(--accent) !important;
+}
+
+/* KING & AVATAR */
+div#lion_image,
+table#player img {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+table#player.table hr {
+    display: none !important;
+}
+
+table#pride.table,
+table#pride.table a {
+    color: var(--text) !important;
+}
+
+/* LOGO COLOR */
+.navbar-header > a > img {
+    filter: sepia(1) saturate(5) hue-rotate(190deg) brightness(0.8) drop-shadow(1px 1px 0 #ffffff) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--box);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border-radius: var(--radius);
+}
+
+/* THEME */
+.col-md-9 {
+    background: var(--box) !important;
+    border: 2px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    box-shadow: 1px 1px 0 #000000;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.panel,
+.alert,
+.feature,
+div.left,
+.cave-grid,
+.mound-grid,
+div#commentBox,
+.navbar,
+button.button,
+a.btn.btn-default.button,
+button#label_currentChannel,
+button.channelSwitcher {
+    border: 2px solid !important;
+    border-color: #ffffff #808080 #808080 #ffffff !important;
+    box-shadow: 1px 1px 0 #000000 !important;
+}
+
+button.button:active,
+a.btn.btn-default.button:active {
+    border-color: #808080 #ffffff #ffffff #808080 !important;
+    box-shadow: inset 1px 1px 0 #000000 !important;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    outline: 1px dotted #000000;
+    outline-offset: -5px;
+}
+
+input,
+textarea,
+select,
+.comment,
+.table .left,
+.inner-table .left {
+    border: 2px solid !important;
+    border-color: #808080 #ffffff #ffffff #808080 !important;
+    box-shadow: inset 1px 1px 0 #000000;
+}
+
+input,
+textarea,
+select {
+    background: #ffffff !important;
+}
+
+.panel {
+    padding-top: 0 !important;
+}
+
+.panel h3 {
+    font-weight: bold;
+    background: linear-gradient(90deg, var(--accent), #1084d0);
+    color: var(--on-accent) !important;
+    font-size: 15px;
+    margin: 0 -10px 10px;
+    padding: 4px 8px;
+}
+
+.top,
+.bottom,
+th,
+.featured-lion {
+    background: linear-gradient(90deg, var(--accent), #1084d0) !important;
+    font-weight: bold;
+    text-align: left;
+}
+
+.featured-lion {
+    text-align: center;
+}
+
+.topbar {
+    background: var(--box) !important;
+    border-bottom: 2px solid #808080 !important;
+}
+
+.navbar li a:hover {
+    background: var(--accent) !important;
+    color: #ffffff !important;
+}
+
+h1 {
+    font-weight: bold;
+    color: #ffffff !important;
+    text-shadow: 2px 2px 0 #000000, 4px 4px 0 var(--accent);
+}
+
+.progress {
+    background: #ffffff !important;
+    border: 2px solid;
+    border-color: #808080 #ffffff #ffffff #808080;
+    height: 22px;
+}
+
+.progress-bar {
+    background-image: repeating-linear-gradient(90deg, transparent 0 9px, #ffffff 9px 11px) !important;
+}
+
+.progress div {
+    color: #000000 !important;
+    mix-blend-mode: normal;
+    font-weight: bold;
+    text-shadow: 0 0 2px #ffffff, 0 0 2px #ffffff;
+}
+
+div#lion_image {
+    position: relative;
+    z-index: 0;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    transform: scale(0.61);
+    transform-origin: 0 0;
+    margin: 22px -49px -34px 49px !important;
+}
+
+div#lion_image .lion-image-block {
+    overflow: visible !important;
+    clip-path: inset(0 -30px 0 -30px);
+}
+
+div#lion_image::after {
+    content: "";
+    position: absolute;
+    top: -36px;
+    left: -80px;
+    width: 328px;
+    height: 308px;
+    background: url('https://i.ibb.co/Wp6zYBWZ/495c90798d2b240abe6a1cf4ebd6f590.gif') center / 100% 100% no-repeat;
+    pointer-events: none;
+    z-index: 5;
+}
+
+::-webkit-scrollbar {
+    width: 16px;
+    height: 16px;
+}
+
+::-webkit-scrollbar-track {
+    background: repeating-conic-gradient(#c0c0c0 0 25%, #ffffff 0 50%) 0 0 / 2px 2px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c0c0c0;
+    border: 2px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+    border-radius: 0;
+}
+
+.cave-grid img,
+.mound-grid img {
+    image-rendering: pixelated;
+}
+
+/* OPTIONAL */
+
+/* LOGO IMAGE
+.navbar-header > a > img {
+    display: none;
+}
+
+.navbar-header > a::after {
+    content: url('LINK HERE');
+}
+*/
+
+/* CAVES & MOUNDS */
+img[src$="unsortedlionsbanner.png"] { object-position: -9999px 0; background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important; }
+img[src$="nestingbanner.png"] { object-position: -9999px 0; background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important; }
+img[src$="overviewbanner.png"] { object-position: -9999px 0; background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important; }
+img[src$="cavedefault.jpg"] { object-position: -9999px 0; background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important; }
+a[href*="create-cave.php"] img { object-position: -9999px 0; background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important; }
+.mound-grid img { object-position: -9999px 0; background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important; }
+
+/* DEN BUTTONS */
+/* img[src$="den_ancestors.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="ancestorsfem.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="achievements.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="showcase.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="beetlebook.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+
+/* ANY IMAGE
+img[src$="FILE NAME.png"] {
+    object-position: -9999px 0;
+    background: url('LINK HERE') center / contain no-repeat !important;
+}
+*/
+
+/* GREYSCALE ICONS
+div.left img,
+img[src*="icon_den_"],
+img[src*="ancestors"],
+img[src*="achievement"],
+img[src$="gold.png"],
+img[src$="silver.png"],
+.member-online,
+.member-offline {
+    filter: grayscale(100%) !important;
+}
+*/

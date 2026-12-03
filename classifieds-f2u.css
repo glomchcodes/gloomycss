@@ -1,0 +1,451 @@
+/*
+CREDITS
+  CSS: gloom (#609257)
+
+RULES
+  1. Keep the credit when editing or sharing this stylesheet.
+  2. Do not repost this template or claim it as your own.
+  3. Personal edits are welcome. Ask before redistributing.
+  4. This theme is unofficial and not affiliated with Lioden.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&family=Arimo:wght@400;700&display=swap');
+
+/* COLORS & FONTS */
+:root {
+    --bg: #ffffff;
+    --box: #ffffff;
+    --box-alt: #eeeeee;
+    --line: #cccccc;
+    --text: #000000;
+    --muted: #888888;
+    --heading: #800080;
+    --link: #0000ee;
+    --accent: #eeeeee;
+    --on-accent: #000000;
+    --energy: #0000ee;
+    --hunger: #551a8b;
+    --exp: #800080;
+    --radius: 0px;
+
+    --body-font: 'Times New Roman', 'Tinos', serif;
+    --head-font: 'Arial', 'Arimo', sans-serif;
+}
+
+/* PAGE */
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+html.nolayout {
+    background: none !important;
+}
+
+.container.main,
+.col-md-9 {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+/* TOPBAR & NAV */
+.topbar,
+.navbar,
+.breadcrumb,
+.navbar-toggle {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.topbar,
+.breadcrumb {
+    background: var(--box-alt) !important;
+}
+
+.navbar-collapse {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar li a:hover {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* css by gloom · #609257 */
+.breadcrumb::after {
+    content: "css by gloom (#609257)";
+    float: right;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* HEADINGS & LINKS */
+h1,
+h2,
+h3 {
+    color: var(--heading) !important;
+    font-family: var(--head-font);
+}
+
+h1 { font-size: 56px; text-align: center !important; }
+h2 { font-size: 24px; }
+h3 { font-size: 18px; }
+
+a:link,
+a:visited {
+    color: var(--link) !important;
+    background: none !important;
+}
+
+a:hover {
+    color: var(--accent) !important;
+}
+
+/* BOXES */
+.panel,
+.alert,
+.feature,
+div.left,
+.cave-grid,
+.mound-grid,
+div#commentBox,
+div.emoteList.active,
+.s-chat-message:nth-child(odd) {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.alert {
+    text-align: center !important;
+}
+
+.xsmall {
+    font-size: 14px !important;
+}
+
+/* LABELS & COMMENTS */
+.comment,
+.table .left,
+.inner-table .left,
+.s-chat-message:nth-child(even) {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.inner-table .right {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border-radius: var(--radius) !important;
+}
+
+.table {
+    background: transparent;
+    border: none !important;
+    border-collapse: separate;
+}
+
+.right_odd {
+    background: none !important;
+}
+
+.breadcrumb,
+.text-muted,
+.s-chat-message_timestamp,
+div#lblCharacterCounter {
+    color: var(--muted) !important;
+}
+
+/* BARS */
+.top,
+.bottom,
+th,
+.featured-lion,
+.alert-danger,
+.alert-warning,
+.badge,
+.s-chat-message__pinned {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.top a,
+.bottom a,
+th a,
+.top a:visited,
+.bottom a:visited,
+th a:visited {
+    color: var(--on-accent) !important;
+    text-decoration: none !important;
+}
+
+.featured-lion {
+    max-width: 640px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+
+/* PROGRESS BARS */
+.progress {
+    background: var(--line);
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar {
+    background: var(--exp) !important;
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar-warning { background: var(--energy) !important; }
+.progress-bar-danger { background: var(--hunger) !important; }
+.progress div { color: var(--on-accent) !important; }
+
+/* INPUTS & BUTTONS */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button,
+button#label_currentChannel,
+button.channelSwitcher,
+.s-chat-sidebar #fraChatChannelMenu {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover,
+button.channelSwitcher.active {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* CHAT */
+div#chatMessageContainer {
+    border: none !important;
+}
+
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+    background-color: var(--box-alt) !important; /* (keep as background-color) */
+    border-left: 4px solid var(--accent) !important;
+}
+
+/* KING & AVATAR */
+div#lion_image,
+table#player img {
+    border-radius: 0;
+    overflow: hidden;
+}
+
+table#player.table hr {
+    display: none !important;
+}
+
+table#pride.table,
+table#pride.table a {
+    color: var(--text) !important;
+}
+
+/* LOGO COLOR */
+.navbar-header > a > img {
+    filter: grayscale(1) sepia(1) saturate(6) hue-rotate(245deg) brightness(0.6) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--box);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border-radius: var(--radius);
+}
+
+/* THEME */
+a:link {
+    color: #0000ee !important;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #551a8b !important;
+}
+
+a:hover {
+    color: #0000ee !important;
+    text-decoration: underline !important;
+}
+
+h1 {
+    font-family: 'Times New Roman', 'Tinos', serif;
+    font-weight: normal;
+    font-size: 40px;
+}
+
+h1::before {
+    content: "\262E  ";
+}
+
+h2,
+h3 {
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.topbar,
+.navbar,
+.breadcrumb {
+    border-bottom: 1px solid #cccccc !important;
+    font-size: 13px;
+}
+
+.panel {
+    border: 1px solid #cccccc !important;
+}
+
+.panel h3 {
+    background: #eeeeee;
+    padding: 4px 8px;
+    font-size: 14px;
+    color: #000000 !important;
+    border: 1px solid #cccccc;
+}
+
+.top,
+.bottom,
+th {
+    border: 1px solid #cccccc !important;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.table .left,
+.inner-table .left {
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.progress {
+    background: #eeeeee !important;
+    border: 1px solid #cccccc;
+    height: 18px;
+}
+
+.progress div {
+    color: #ffffff !important;
+    font-family: 'Arial', 'Arimo', sans-serif;
+    font-size: 11px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000 !important;
+}
+
+button.button,
+a.btn.btn-default.button,
+input[type="submit"] {
+    background: linear-gradient(#ffffff, #dddddd) !important;
+    border: 1px solid #999999 !important;
+    border-radius: 3px !important;
+    font-family: 'Arial', 'Arimo', sans-serif;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover {
+    background: #dddddd !important;
+    color: #000000 !important;
+}
+
+.comment {
+    border-bottom: 1px dotted #cccccc !important;
+}
+
+.badge {
+    background: #800080 !important;
+    color: #ffffff !important;
+}
+
+.featured-lion {
+    border: 1px solid #cccccc !important;
+}
+
+.featured-lion::before {
+    content: "\2605  ";
+    color: #800080;
+}
+
+div#lion_image {
+    border: 1px solid #cccccc !important;
+    padding: 4px;
+    background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cccccc;
+    border-radius: 0;
+}
+
+/* OPTIONAL */
+
+/* LOGO IMAGE
+.navbar-header > a > img {
+    display: none;
+}
+
+.navbar-header > a::after {
+    content: url('LINK HERE');
+}
+*/
+
+/* CAVES & MOUNDS */
+/* img[src$="unsortedlionsbanner.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="nestingbanner.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="overviewbanner.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="cavedefault.jpg"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* a[href*="create-cave.php"] img { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* .mound-grid img { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+
+/* DEN BUTTONS */
+/* img[src$="den_ancestors.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="ancestorsfem.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="achievements.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="showcase.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+/* img[src$="beetlebook.png"] { object-position: -9999px 0; background: url('LINK HERE') center / contain no-repeat !important; } */
+
+/* ANY IMAGE
+img[src$="FILE NAME.png"] {
+    object-position: -9999px 0;
+    background: url('LINK HERE') center / contain no-repeat !important;
+}
+*/
+
+/* GREYSCALE ICONS
+div.left img,
+img[src*="icon_den_"],
+img[src*="ancestors"],
+img[src*="achievement"],
+img[src$="gold.png"],
+img[src$="silver.png"],
+.member-online,
+.member-offline {
+    filter: grayscale(100%) !important;
+}
+*/
