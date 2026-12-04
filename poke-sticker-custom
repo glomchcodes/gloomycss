@@ -1,0 +1,603 @@
+/*
+CREDITS
+  CSS: gloom (#609257)
+
+RULES
+  1. Keep the credit when editing or sharing this stylesheet.
+  2. Do not repost this template or claim it as your own.
+  3. Personal edits are welcome. Ask before redistributing.
+  4. This theme is unofficial and not affiliated with Lioden.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Varela+Round&display=swap');
+
+/* COLORS & FONTS */
+:root {
+    --bg: #e6d6c6;
+    --box: #fffaf3;
+    --box-alt: #f6ece0;
+    --line: #e8d3bf;
+    --text: #5a4436;
+    --muted: #9a8574;
+    --heading: #e07a60;
+    --link: #3f8fba;
+    --accent: #a8d8ee;
+    --on-accent: #3d3029;
+    --energy: #f5a37f;
+    --hunger: #9fd17a;
+    --exp: #7fc1e6;
+    --radius: 16px;
+
+    --body-font: 'Varela Round', sans-serif;
+    --head-font: 'Coiny', cursive;
+}
+
+/* PAGE */
+body {
+    background: var(--bg) url('https://64.media.tumblr.com/tumblr_lrrm1a3XOq1qb35djo6_500.jpg') center top / 500px auto repeat;
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+html.nolayout {
+    background: none !important;
+}
+
+.container.main,
+.col-md-9 {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+.sidebar {
+    background: var(--box-alt) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* TOPBAR & NAV */
+.topbar,
+.navbar,
+.breadcrumb,
+.navbar-toggle {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.topbar,
+.breadcrumb {
+    background: var(--box-alt) !important;
+}
+
+.navbar-collapse {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar li a:hover {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* css by gloom · #609257 */
+.breadcrumb::after {
+    content: "css by gloom (#609257)";
+    float: right;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* HEADINGS & LINKS */
+h1,
+h2,
+h3 {
+    color: var(--heading) !important;
+    font-family: var(--head-font);
+}
+
+h1 { font-size: 56px; text-align: center !important; }
+h2 { font-size: 24px; }
+h3 { font-size: 18px; }
+
+a:link,
+a:visited {
+    color: var(--link) !important;
+    background: none !important;
+}
+
+a:hover {
+    color: var(--accent) !important;
+}
+
+/* BOXES */
+.panel,
+.alert,
+.feature,
+div.left,
+.cave-grid,
+.mound-grid,
+div#commentBox,
+div.emoteList.active,
+.s-chat-message:nth-child(odd) {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.alert {
+    text-align: center !important;
+}
+
+.xsmall {
+    font-size: 14px !important;
+}
+
+/* LABELS & COMMENTS */
+.comment,
+.table .left,
+.inner-table .left,
+.s-chat-message:nth-child(even) {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.inner-table .right {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border-radius: var(--radius) !important;
+}
+
+.table {
+    background: transparent;
+    border: none !important;
+    border-collapse: separate;
+}
+
+.right_odd {
+    background: none !important;
+}
+
+.breadcrumb,
+.text-muted,
+.s-chat-message_timestamp,
+div#lblCharacterCounter {
+    color: var(--muted) !important;
+}
+
+/* BARS */
+.top,
+.bottom,
+th,
+.featured-lion,
+.alert-danger,
+.alert-warning,
+.badge,
+.s-chat-message__pinned {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.top a,
+.bottom a,
+th a,
+.top a:link,
+.bottom a:link,
+th a:link,
+.top a:visited,
+.bottom a:visited,
+th a:visited {
+    color: var(--on-accent) !important;
+    text-decoration: none !important;
+}
+
+.featured-lion {
+    max-width: 640px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+
+/* PROGRESS BARS */
+.progress {
+    background: var(--line);
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar {
+    background: var(--exp) !important;
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar-warning { background: var(--energy) !important; }
+.progress-bar-danger { background: var(--hunger) !important; }
+.progress div { color: var(--on-accent) !important; }
+
+/* INPUTS & BUTTONS */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button,
+button#label_currentChannel,
+button.channelSwitcher,
+.s-chat-sidebar #fraChatChannelMenu {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover,
+button.channelSwitcher.active {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* CHAT */
+div#chatMessageContainer {
+    border: none !important;
+}
+
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+    background-color: var(--box-alt) !important; /* (keep as background-color) */
+    border-left: 4px solid var(--accent) !important;
+}
+
+/* KING & AVATAR */
+div#lion_image,
+table#player img {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+table#player.table hr {
+    display: none !important;
+}
+
+table#pride.table,
+table#pride.table a {
+    color: var(--text) !important;
+}
+
+/* LOGO COLOR */
+.navbar-header > a > img {
+    filter: sepia(1) saturate(2.4) hue-rotate(330deg) brightness(1.05) drop-shadow(0 0 2px #ffffff) drop-shadow(0 0 2px #ffffff) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--box);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border-radius: var(--radius);
+}
+
+/* THEME */
+.col-md-9 {
+    position: relative;
+    background: rgba(255, 250, 243, 0.95) !important;
+    border: 5px solid #ffffff !important;
+    border-radius: var(--radius) !important;
+    box-shadow: 0 4px 12px rgba(90, 68, 54, 0.2);
+    padding: 18px 22px !important;
+}
+
+.col-md-9::after,
+.sidebar::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 34px;
+    height: 34px;
+    background: linear-gradient(225deg, var(--bg) 50%, #ffffff 50%, #efe3d6 100%);
+    border-radius: 0 var(--radius) 0 12px;
+    box-shadow: -2px 2px 4px rgba(90, 68, 54, 0.18);
+    pointer-events: none;
+}
+
+.sidebar {
+    position: relative;
+    background: rgba(246, 236, 224, 0.96) !important;
+    border: 5px solid #ffffff !important;
+    box-shadow: 0 4px 12px rgba(90, 68, 54, 0.2);
+    padding: 16px !important;
+}
+
+.panel,
+.alert,
+.feature,
+div.left,
+.navbar,
+button.button,
+a.btn.btn-default.button,
+div#commentBox {
+    border: 3px solid #ffffff !important;
+    box-shadow: 0 2px 6px rgba(90, 68, 54, 0.15) !important;
+}
+
+.navbar {
+    margin-bottom: 16px !important;
+}
+
+.topbar {
+    background: repeating-linear-gradient(135deg, #fffaf3 0 10px, #f6ece0 10px 20px) !important;
+}
+
+.breadcrumb,
+.top,
+.bottom,
+th,
+.featured-lion {
+    background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0 8px, transparent 8px 16px), var(--accent) !important;
+    border: none !important;
+    border-radius: 4px !important;
+    box-shadow: 0 2px 5px rgba(90, 68, 54, 0.15) !important;
+    -webkit-mask: radial-gradient(circle 4px at 0 50%, transparent 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 4px at 100% 50%, transparent 98%, #000) right / 51% 100% no-repeat;
+}
+
+.breadcrumb {
+    background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 8px, transparent 8px 16px), #fbd9c8 !important;
+    margin: 0 0 20px !important;
+    padding: 10px 18px !important;
+}
+
+.breadcrumb,
+.breadcrumb a:link,
+.breadcrumb a:visited,
+.breadcrumb::after {
+    color: var(--text) !important;
+}
+
+h1 {
+    color: var(--heading) !important;
+    text-shadow: 3px 0 0 #ffffff, -3px 0 0 #ffffff, 0 3px 0 #ffffff, 0 -3px 0 #ffffff, 2px 2px 0 #ffffff, -2px -2px 0 #ffffff, 2px -2px 0 #ffffff, -2px 2px 0 #ffffff, 0 5px 6px rgba(90, 68, 54, 0.25);
+}
+
+h1::before,
+h1::after {
+    content: "\2726";
+    color: var(--exp);
+    font-size: 0.5em;
+    vertical-align: middle;
+    margin: 0 12px;
+}
+
+.sidebar h3,
+.panel h3 {
+    text-shadow: 2px 0 0 #ffffff, -2px 0 0 #ffffff, 0 2px 0 #ffffff, 0 -2px 0 #ffffff, 0 3px 4px rgba(90, 68, 54, 0.2);
+}
+
+.progress {
+    background: #ffffff !important;
+    border: 2px solid #ffffff;
+    box-shadow: inset 0 1px 3px rgba(90, 68, 54, 0.2);
+}
+
+.progress-bar {
+    background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.35) 0 6px, transparent 6px 12px) !important;
+}
+
+.progress div {
+    color: var(--text) !important;
+    font-weight: bold;
+    text-shadow: 0 0 3px #ffffff, 0 0 3px #ffffff;
+}
+
+div#lion_image {
+    border: 7px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(90, 68, 54, 0.3), 0 0 0 9px var(--accent);
+    transform: rotate(-3deg);
+    transition: transform .3s;
+}
+
+div#lion_image:hover {
+    transform: rotate(2deg) scale(1.03);
+}
+
+td:has(> a > div#lion_image) {
+    padding: 24px 22px 22px 24px !important;
+    vertical-align: middle !important;
+}
+
+table#player img {
+    border: 5px solid #ffffff;
+    box-shadow: 0 3px 8px rgba(90, 68, 54, 0.25);
+    transform: rotate(3deg);
+}
+
+.col-md-4:has(> a > .cave-grid),
+.col-md-3:has(> a > .mound-grid),
+.dynastylist {
+    padding: 7px 8px !important;
+    margin: 0 !important;
+}
+
+div:has(> .dynastylist) {
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+div:has(> .col-md-4 > a > .cave-grid),
+div:has(> .col-md-3 > a > .mound-grid) {
+    margin-bottom: 12px;
+}
+
+.cave-grid,
+.mound-grid,
+.dynastylist div.left {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 52px !important;
+    padding: 4px 12px !important;
+    font-size: 13px !important;
+    font-weight: 700;
+    line-height: 1.2 !important;
+    overflow: hidden;
+    border: 3px solid #ffffff !important;
+    border-radius: 999px !important;
+    box-shadow: 0 2px 6px rgba(90, 68, 54, 0.18) !important;
+    transition: transform .2s;
+}
+
+.cave-grid:hover,
+.mound-grid:hover,
+.dynastylist div.left:hover {
+    transform: rotate(-2deg) translateY(-3px);
+    box-shadow: 0 6px 12px rgba(90, 68, 54, 0.22) !important;
+}
+
+.cave-grid br,
+.mound-grid br,
+.dynastylist div.left br {
+    display: none;
+}
+
+.dynastylist div.left {
+    flex-direction: row-reverse;
+}
+
+.dynastylist h3 {
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    font-family: var(--body-font);
+    font-weight: 700;
+    color: var(--text) !important;
+    text-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cave-grid img,
+.mound-grid img,
+.dynastylist img {
+    flex: 0 0 auto;
+    width: 36px !important;
+    height: 36px !important;
+    margin: 0 !important;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(90, 68, 54, 0.3);
+}
+
+:is(.col-md-4:nth-child(6n+1) > a > .cave-grid, .col-md-3:nth-child(6n+1) > a > .mound-grid, .dynastylist:nth-child(6n+1) div.left, div:has(> .col-md-4 > a > .cave-grid) > div > .col-md-4:nth-child(6n+4) > a > .cave-grid) {
+    background: #fcd9c8 !important;
+}
+
+:is(.col-md-4:nth-child(6n+2) > a > .cave-grid, .col-md-3:nth-child(6n+2) > a > .mound-grid, .dynastylist:nth-child(6n+2) div.left, div:has(> .col-md-4 > a > .cave-grid) > div > .col-md-4:nth-child(6n+5) > a > .cave-grid) {
+    background: #dcefc6 !important;
+}
+
+:is(.col-md-4:nth-child(6n+3) > a > .cave-grid, .col-md-3:nth-child(6n+3) > a > .mound-grid, .dynastylist:nth-child(6n+3) div.left, div:has(> .col-md-4 > a > .cave-grid) > div > .col-md-4:nth-child(6n) > a > .cave-grid) {
+    background: #d3ecf8 !important;
+}
+
+:is(.col-md-4:nth-child(6n+4) > a > .cave-grid, .col-md-3:nth-child(6n+4) > a > .mound-grid, .dynastylist:nth-child(6n+4) div.left, div:has(> .col-md-4 > a > .cave-grid) > div > .col-md-4:nth-child(6n+1) > a > .cave-grid) {
+    background: #fbeec0 !important;
+}
+
+:is(.col-md-4:nth-child(6n+5) > a > .cave-grid, .col-md-3:nth-child(6n+5) > a > .mound-grid, .dynastylist:nth-child(6n+5) div.left, div:has(> .col-md-4 > a > .cave-grid) > div > .col-md-4:nth-child(6n+2) > a > .cave-grid) {
+    background: #cdeee6 !important;
+}
+
+:is(.col-md-4:nth-child(6n) > a > .cave-grid, .col-md-3:nth-child(6n) > a > .mound-grid, .dynastylist:nth-child(6n) div.left, div:has(> .col-md-4 > a > .cave-grid) > div > .col-md-4:nth-child(6n+3) > a > .cave-grid) {
+    background: #fde3c2 !important;
+}
+
+::-webkit-scrollbar {
+    width: 14px;
+    height: 14px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--box-alt);
+}
+
+::-webkit-scrollbar-thumb {
+    background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0 5px, transparent 5px 10px), var(--accent);
+    border: 3px solid #ffffff;
+    border-radius: 999px;
+}
+
+a:hover {
+    color: var(--heading) !important;
+}
+
+.col-md-9 table,
+.col-md-9 table td,
+.col-md-9 table th,
+.col-md-9 .table-bordered {
+    border-color: var(--line) !important;
+}
+
+/* OPTIONAL */
+
+/* LOGO IMAGE
+.navbar-header > a > img {
+    display: none;
+}
+
+.navbar-header > a::after {
+    content: url('LINK HERE');
+}
+*/
+
+/* CAVES & MOUNDS */
+img[src$="unsortedlionsbanner.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="nestingbanner.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="overviewbanner.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="cavedefault.jpg"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="caveunused.jpg"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+a[href*="create-cave.php"] img { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+.mound-grid img { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+
+/* DEN BUTTONS */
+img[src$="den_ancestors.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="ancestorsfem.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="achievements.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="showcase.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+img[src$="beetlebook.png"] { object-position: -9999px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/5/51/Pokebola-pokeball-png-0.png') center / contain no-repeat !important; }
+
+/* ANY IMAGE
+img[src$="FILE NAME.png"] {
+    object-position: -9999px 0;
+    background: url('LINK HERE') center / contain no-repeat !important;
+}
+*/
+
+/* GREYSCALE ICONS
+div.left img,
+img[src*="icon_den_"],
+img[src*="ancestors"],
+img[src*="achievement"],
+img[src$="gold.png"],
+img[src$="silver.png"],
+.member-online,
+.member-offline {
+    filter: grayscale(100%) !important;
+}
+*/
