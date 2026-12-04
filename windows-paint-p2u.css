@@ -50,6 +50,14 @@ html.nolayout {
     box-shadow: none;
 }
 
+.sidebar {
+    background: var(--box-alt) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
 /* TOPBAR & NAV */
 .topbar,
 .navbar,
@@ -184,6 +192,9 @@ th,
 .top a,
 .bottom a,
 th a,
+.top a:link,
+.bottom a:link,
+th a:link,
 .top a:visited,
 .bottom a:visited,
 th a:visited {
@@ -288,8 +299,7 @@ table#pride.table a {
     border: 2px solid;
     border-color: #ffffff #808080 #808080 #ffffff;
     box-shadow: 1px 1px 0 #000000;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding: 18px 22px !important;
 }
 
 .panel,
@@ -443,9 +453,120 @@ div#lion_image::after {
     border-radius: 0;
 }
 
+.sidebar {
+    background: var(--box) !important;
+    border: 2px solid !important;
+    border-color: #ffffff #808080 #808080 #ffffff !important;
+    box-shadow: 1px 1px 0 #000000;
+    padding: 16px !important;
+}
+
+.sidebar .panel {
+    margin-bottom: 18px !important;
+}
+
+.navbar {
+    margin-bottom: 16px !important;
+}
+
+.breadcrumb {
+    margin: 0 0 20px !important;
+    padding: 10px 18px !important;
+}
+
+.col-md-4:has(> a > .cave-grid),
+.col-md-3:has(> a > .mound-grid),
+.dynastylist {
+    padding: 7px 8px !important;
+    margin: 0 !important;
+}
+
+div:has(> .dynastylist) {
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+div:has(> .col-md-4 > a > .cave-grid),
+div:has(> .col-md-3 > a > .mound-grid) {
+    margin-bottom: 12px;
+}
+
+.col-md-9 .table {
+    margin-bottom: 22px;
+}
+
+.col-md-9 h1 {
+    margin: 22px 0 18px;
+}
+
+.cave-grid,
+.mound-grid,
+.dynastylist div.left {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    height: 52px !important;
+    padding: 4px 12px !important;
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    text-align: left !important;
+    overflow: hidden;
+}
+
+.cave-grid:hover,
+.mound-grid:hover,
+.dynastylist div.left:hover {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+.cave-grid:hover *,
+.mound-grid:hover *,
+.dynastylist div.left:hover h3 {
+    color: var(--on-accent) !important;
+}
+
+.cave-grid br,
+.mound-grid br,
+.dynastylist div.left br {
+    display: none;
+}
+
+.dynastylist div.left {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.dynastylist h3 {
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    font-family: var(--body-font);
+    color: var(--text) !important;
+    margin: 0;
+    padding: 0;
+}
+
 .cave-grid img,
-.mound-grid img {
-    image-rendering: pixelated;
+.mound-grid img,
+.dynastylist img {
+    flex: 0 0 auto;
+    width: 36px !important;
+    height: 36px !important;
+    margin: 0 !important;
+}
+
+.dynastylist img {
+    object-position: -9999px 0;
+    background: url('https://i.ibb.co/Jwb8VCT6/tumblr-4b99aaf5b902aa717e11cce06b904271-ec82dfc4-540.png') center / contain no-repeat !important;
+}
+
+.col-md-9 table,
+.col-md-9 table td,
+.col-md-9 table th,
+.col-md-9 .table-bordered {
+    border-color: var(--line) !important;
 }
 
 /* OPTIONAL */
