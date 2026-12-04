@@ -13,19 +13,19 @@ RULES
 
 /* COLORS & FONTS */
 :root {
-    --bg: #0d1838;
-    --box: #14204a;
-    --box-alt: #1f2e5e;
-    --line: #3b4c85;
-    --text: #eef0fa;
-    --muted: #a9b0d0;
-    --heading: #f3c4cf;
-    --link: #9fc3ff;
-    --accent: #e8a6b8;
-    --on-accent: #14204a;
-    --energy: #9fc3ff;
-    --hunger: #e8a6b8;
-    --exp: #f0c99a;
+    --bg: #070b18;
+    --box: #0b1226;
+    --box-alt: #111a33;
+    --line: #26365e;
+    --text: #dfe6f5;
+    --muted: #8994b3;
+    --heading: #cfe3ff;
+    --link: #8fb8ff;
+    --accent: #2f4a78;
+    --on-accent: #e6eeff;
+    --energy: #8fb8ff;
+    --hunger: #5fc4d0;
+    --exp: #c9d6ea;
     --radius: 8px;
 
     --body-font: 'Mulish', sans-serif;
@@ -50,7 +50,7 @@ html.nolayout {
     box-shadow: none;
 }
 
-.col-md-3 {
+.sidebar {
     background: var(--box-alt) !important;
     border: 1px solid var(--line) !important;
     border-radius: var(--radius) !important;
@@ -192,6 +192,9 @@ th,
 .top a,
 .bottom a,
 th a,
+.top a:link,
+.bottom a:link,
+th a:link,
 .top a:visited,
 .bottom a:visited,
 th a:visited {
@@ -272,7 +275,7 @@ table#pride.table a {
 
 /* LOGO COLOR */
 .navbar-header > a > img {
-    filter: sepia(1) saturate(3) hue-rotate(290deg) brightness(1.15) !important;
+    filter: sepia(1) saturate(3) hue-rotate(185deg) brightness(1.1) !important;
 }
 
 /* SCROLLBAR */
@@ -292,7 +295,7 @@ table#pride.table a {
 
 /* PANELS */
 .col-md-9 {
-    background: rgba(20, 32, 74, 0.9) !important;
+    background: rgba(11, 18, 38, 0.92) !important;
     border: 1px solid var(--line) !important;
     border-radius: var(--radius) !important;
     padding-top: 10px;
@@ -301,7 +304,11 @@ table#pride.table a {
 
 .progress div {
     color: var(--text) !important;
-    text-shadow: 0 0 3px #0d1838, 0 0 3px #0d1838;
+    text-shadow: 0 0 3px #070b18, 0 0 3px #070b18;
+}
+
+a:hover {
+    color: var(--heading) !important;
 }
 
 /* OPTIONAL */
