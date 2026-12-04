@@ -1,0 +1,534 @@
+/*
+CREDITS
+  CSS: gloom (#609257)
+
+RULES
+  1. Keep the credit when editing or sharing this stylesheet.
+  2. Do not repost this template or claim it as your own.
+  3. Personal edits are welcome. Ask before redistributing.
+  4. This theme is unofficial and not affiliated with Lioden.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600;1,700&family=Lora:wght@400;600&display=swap');
+
+/* COLORS & FONTS */
+:root {
+    --bg: #f4f2d8;
+    --box: rgba(255, 253, 240, 0.94);
+    --box-alt: rgba(247, 240, 214, 0.96);
+    --line: #cdbf98;
+    --text: #4b3a2a;
+    --muted: #8c7a62;
+    --heading: #c8372d;
+    --link: #b83a2f;
+    --accent: #d9483b;
+    --on-accent: #fffdf0;
+    --energy: #e0503f;
+    --hunger: #e8b33a;
+    --exp: #6f9a4f;
+    --radius: 10px;
+
+    --body-font: 'Lora', serif;
+    --head-font: 'Playfair Display', serif;
+}
+
+/* PAGE */
+body {
+    background: var(--bg) url('https://64.media.tumblr.com/tumblr_mcoevteTs81resfj5o1_500.pnj') center top / 500px auto repeat;
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+html.nolayout {
+    background: none !important;
+}
+
+.container.main,
+.col-md-9 {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+.sidebar {
+    background: var(--box-alt) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* TOPBAR & NAV */
+.topbar,
+.navbar,
+.breadcrumb,
+.navbar-toggle {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.topbar,
+.breadcrumb {
+    background: var(--box-alt) !important;
+}
+
+.navbar-collapse {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar li a:hover {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* css by gloom · #609257 */
+.breadcrumb::after {
+    content: "css by gloom (#609257)";
+    float: right;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* HEADINGS & LINKS */
+h1,
+h2,
+h3 {
+    color: var(--heading) !important;
+    font-family: var(--head-font);
+}
+
+h1 { font-size: 56px; text-align: center !important; }
+h2 { font-size: 24px; }
+h3 { font-size: 18px; }
+
+a:link,
+a:visited {
+    color: var(--link) !important;
+    background: none !important;
+}
+
+a:hover {
+    color: var(--accent) !important;
+}
+
+/* BOXES */
+.panel,
+.alert,
+.feature,
+div.left,
+.cave-grid,
+.mound-grid,
+div#commentBox,
+div.emoteList.active,
+.s-chat-message:nth-child(odd) {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+}
+
+.alert {
+    text-align: center !important;
+}
+
+.xsmall {
+    font-size: 14px !important;
+}
+
+/* LABELS & COMMENTS */
+.comment,
+.table .left,
+.inner-table .left,
+.s-chat-message:nth-child(even) {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.inner-table .right {
+    background: var(--box) !important;
+    color: var(--text) !important;
+    border-radius: var(--radius) !important;
+}
+
+.table {
+    background: transparent;
+    border: none !important;
+    border-collapse: separate;
+}
+
+.right_odd {
+    background: none !important;
+}
+
+.breadcrumb,
+.text-muted,
+.s-chat-message_timestamp,
+div#lblCharacterCounter {
+    color: var(--muted) !important;
+}
+
+/* BARS */
+.top,
+.bottom,
+th,
+.featured-lion,
+.alert-danger,
+.alert-warning,
+.badge,
+.s-chat-message__pinned {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+}
+
+.top a,
+.bottom a,
+th a,
+.top a:visited,
+.bottom a:visited,
+th a:visited {
+    color: var(--on-accent) !important;
+    text-decoration: none !important;
+}
+
+.featured-lion {
+    max-width: 640px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+
+/* PROGRESS BARS */
+.progress {
+    background: var(--line);
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar {
+    background: var(--exp) !important;
+    border-radius: var(--radius) !important;
+}
+
+.progress-bar-warning { background: var(--energy) !important; }
+.progress-bar-danger { background: var(--hunger) !important; }
+.progress div { color: var(--on-accent) !important; }
+
+/* INPUTS & BUTTONS */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button,
+button#label_currentChannel,
+button.channelSwitcher,
+.s-chat-sidebar #fraChatChannelMenu {
+    background: var(--box-alt) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+button.button:hover,
+a.btn.btn-default.button:hover,
+button.channelSwitcher.active {
+    background: var(--accent) !important;
+    color: var(--on-accent) !important;
+}
+
+/* CHAT */
+div#chatMessageContainer {
+    border: none !important;
+}
+
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+    background-color: var(--box-alt) !important; /* (keep as background-color) */
+    border-left: 4px solid var(--accent) !important;
+}
+
+/* KING & AVATAR */
+div#lion_image,
+table#player img {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+table#player.table hr {
+    display: none !important;
+}
+
+table#pride.table,
+table#pride.table a {
+    color: var(--text) !important;
+}
+
+/* LOGO COLOR */
+.navbar-header > a > img {
+    filter: sepia(1) saturate(5) hue-rotate(315deg) brightness(0.9) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--box);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border-radius: var(--radius);
+}
+
+/* THEME */
+.col-md-9 {
+    background: rgba(255, 253, 240, 0.88) !important;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    outline: 2px dashed rgba(217, 72, 59, 0.45);
+    outline-offset: -8px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+h1 {
+    font-style: italic;
+    font-weight: 700;
+    text-shadow: 2px 2px 0 #fffdf0;
+}
+
+h1::before,
+h1::after {
+    content: " \2740 ";
+    color: var(--exp);
+    font-size: 0.45em;
+    font-style: normal;
+    vertical-align: middle;
+}
+
+h3 {
+    font-style: italic;
+    border-bottom: 2px dashed var(--line);
+    padding-bottom: 8px;
+}
+
+h3::before {
+    content: "\273F  ";
+    color: var(--exp);
+    font-style: normal;
+}
+
+.topbar {
+    background:
+    repeating-linear-gradient(90deg, rgba(217, 72, 59, 0.35) 0 10px, transparent 10px 20px),
+    repeating-linear-gradient(0deg, rgba(217, 72, 59, 0.35) 0 10px, transparent 10px 20px),
+    #fffdf0 !important;
+    color: var(--text) !important;
+    font-weight: 700;
+}
+
+.navbar {
+    border: 1px solid var(--line) !important;
+    outline: 2px dashed rgba(217, 72, 59, 0.4);
+    outline-offset: -6px;
+}
+
+.navbar li a:hover {
+    border-radius: 999px;
+}
+
+.panel,
+div#commentBox,
+.feature,
+div.left {
+    border: 1px solid var(--line) !important;
+    outline: 2px dashed rgba(217, 72, 59, 0.4);
+    outline-offset: -6px;
+    box-shadow: 0 4px 10px rgba(75, 58, 42, 0.12) !important;
+}
+
+.feature:hover,
+div.left:hover {
+    outline-color: var(--exp);
+    transform: translateY(-2px);
+    transition: transform .2s;
+}
+
+.top,
+.bottom,
+th {
+    background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 8px, transparent 8px 16px),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.18) 0 8px, transparent 8px 16px),
+    var(--accent) !important;
+}
+
+.progress {
+    border: 1px solid var(--line);
+}
+
+.progress div {
+    text-shadow: 0 1px 2px rgba(75, 58, 42, 0.9), 0 0 4px rgba(75, 58, 42, 0.6);
+    font-weight: 600;
+}
+
+.progress-bar {
+    background-image: radial-gradient(circle, rgba(255, 253, 240, 0.45) 1.5px, transparent 2px) !important;
+    background-size: 8px 8px !important;
+}
+
+div#lion_image {
+    border: 4px solid #fffdf0;
+    box-shadow: 0 0 0 3px var(--accent), 0 0 0 7px #fffdf0, 0 0 0 9px var(--exp), 0 6px 16px rgba(75, 58, 42, 0.25);
+}
+
+table#player img {
+    border: 3px solid var(--accent);
+}
+
+.featured-lion {
+    background: var(--exp) !important;
+    border-radius: 999px !important;
+    margin-top: 20px !important;
+    font-style: italic;
+}
+
+button.button,
+a.btn.btn-default.button {
+    border-radius: 999px !important;
+    border: 1px solid var(--accent) !important;
+}
+
+.comment {
+    border-left: 4px solid var(--accent) !important;
+}
+
+.comment:nth-child(even) {
+    border-left-color: var(--exp) !important;
+}
+
+.cave-grid,
+.mound-grid,
+.dynastylist div.left {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 52px !important;
+    padding: 4px 12px !important;
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    overflow: hidden;
+    border: 1px solid var(--line) !important;
+    outline: 2px dashed rgba(217, 72, 59, 0.4);
+    outline-offset: -5px;
+    box-shadow: 0 3px 8px rgba(75, 58, 42, 0.12) !important;
+    transition: transform .2s;
+}
+
+.cave-grid:hover,
+.mound-grid:hover,
+.dynastylist div.left:hover {
+    outline-color: var(--exp);
+    transform: translateY(-2px);
+}
+
+.cave-grid br,
+.mound-grid br,
+.dynastylist div.left br {
+    display: none;
+}
+
+.dynastylist div.left {
+    flex-direction: row-reverse;
+}
+
+.dynastylist h3 {
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    font-family: var(--body-font);
+    font-style: normal;
+    color: var(--text) !important;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.dynastylist h3::before {
+    content: none;
+}
+
+.cave-grid img,
+.mound-grid img,
+.dynastylist img {
+    flex: 0 0 auto;
+    width: 36px !important;
+    height: 36px !important;
+    margin: 0 !important;
+    image-rendering: pixelated;
+}
+
+.col-md-9 table,
+.col-md-9 table td,
+.col-md-9 table th,
+.col-md-9 .table-bordered {
+    border-color: var(--line) !important;
+}
+
+/* OPTIONAL */
+
+/* LOGO IMAGE
+.navbar-header > a > img {
+    display: none;
+}
+
+.navbar-header > a::after {
+    content: url('LINK HERE');
+}
+*/
+
+/* CAVES & MOUNDS */
+img[src$="unsortedlionsbanner.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="nestingbanner.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="overviewbanner.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="cavedefault.jpg"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+a[href*="create-cave.php"] img { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+.mound-grid img { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+
+/* DEN BUTTONS */
+img[src$="den_ancestors.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="ancestorsfem.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="achievements.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="showcase.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+img[src$="beetlebook.png"] { object-position: -9999px 0; background: url('https://64.media.tumblr.com/fbe001d426369818f81d11e4da5d6e1b/c3bad7e1a064290f-23/s400x600/0d86ab194eb0ed836d991eca5672db115a7ff987.png') center / contain no-repeat !important; }
+
+/* ANY IMAGE
+img[src$="FILE NAME.png"] {
+    object-position: -9999px 0;
+    background: url('LINK HERE') center / contain no-repeat !important;
+}
+*/
+
+/* GREYSCALE ICONS
+div.left img,
+img[src*="icon_den_"],
+img[src*="ancestors"],
+img[src*="achievement"],
+img[src$="gold.png"],
+img[src$="silver.png"],
+.member-online,
+.member-offline {
+    filter: grayscale(100%) !important;
+}
+*/
